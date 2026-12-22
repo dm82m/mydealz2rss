@@ -2,9 +2,6 @@ name: RSS-Feed erzeugen und veröffentlichen
 
 on:
   workflow_dispatch:
-  schedule:
-    # UTC, alle 10 Minuten; nicht direkt zum Stundenwechsel.
-    - cron: '4,14,24,34,44,54 * * * *'
 
 permissions:
   contents: read

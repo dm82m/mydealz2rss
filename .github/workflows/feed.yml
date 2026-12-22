@@ -44,7 +44,7 @@ jobs:
     timeout-minutes: 10
     permissions:
       pages: write
-      id-token: ***
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

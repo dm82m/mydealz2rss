@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   schedule:
     # UTC, alle 10 Minuten; nicht direkt zum Stundenwechsel.
-    - cron: '3,13,23,33,43,53 * * * *'
+    - cron: '4,14,24,34,44,54 * * * *'
 
 permissions:
   contents: read

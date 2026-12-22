@@ -12,7 +12,7 @@ Die Adresse kann direkt in einem RSS-Reader verwendet werden.
 
 ## Aktualisierung
 
-Ein Cloudflare Worker ist so eingerichtet, dass er den GitHub-Actions-Workflow alle zehn Minuten startet. Die automatische Ausführung wird noch geprüft; Verzögerungen und Ausfälle sind möglich. Der Workflow kann auch manuell über **Actions → RSS-Feed erzeugen und veröffentlichen → Run workflow** gestartet werden.
+Ein Cloudflare Worker ist so konfiguriert, dass er den GitHub-Actions-Workflow alle zehn Minuten startet. Die Ausführung und Veröffentlichung können sich verzögern oder ausfallen. Der Workflow kann auch manuell über **Actions → RSS-Feed erzeugen und veröffentlichen → Run workflow** gestartet werden.
 
 Schlägt der Abruf fehl oder werden keine Deals gefunden, bleibt der zuletzt erfolgreich veröffentlichte Feed erhalten. Ändert sich die Struktur der mydealz-Webseite, muss möglicherweise das Skript angepasst werden.
 
